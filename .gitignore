@@ -1,0 +1,14 @@
+# 屏蔽本地数据文件 (保护隐私)
+work_log.json
+
+# 屏蔽打包产生的垃圾
+build/
+dist/
+*.spec
+
+# 屏蔽 Python 缓存
+__pycache__/
+*.pyc
+
+# 屏蔽 Mac 系统文件
+.DS_Store
